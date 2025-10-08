@@ -4,7 +4,27 @@
 
 
 .site-content {
-    background-color: rgb(28, 141, 28);
+    background-color: rgb(20, 148, 20);
 }
 
 
+.site-footer {
+    background-color: aquamarine;
+}
+
+
+.site-header-2 {
+    background-color: yellow;
+}
+
+
+.site-content-2 {
+    background-color: lightyellow;
+}
+
+
+.site-footer-2{
+    background-color: lightgray;
+
+
+}
